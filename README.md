@@ -25,10 +25,10 @@ Membantu pemilik coffee shop mengambil keputusan operasional, seperti penjadwala
 | Top 5 Products | Produk apa yang paling banyak terjual? |
 
 ## 📌 Insight Utama
-- Jam puncak penjualan: GANTI_JAM
-- Hari tersibuk: GANTI_HARI
-- Kategori dengan pendapatan terbesar: GANTI_KATEGORI
-- Produk terlaris: GANTI_PRODUK
+- Jam puncak penjualan: 10 AM
+- Hari tersibuk: JUMAT
+- Kategori dengan pendapatan terbesar: BAKERY
+- Produk terlaris: ETHIOPIA
 
 ## 🛠 Tools
 Tableau Public · Microsoft Excel
